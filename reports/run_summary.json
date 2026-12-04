@@ -1,0 +1,9 @@
+{
+  "best_model": "Logistic regression",
+  "rows_raw": 284807,
+  "rows_after_dedup": 283726,
+  "fraud_after_dedup": 473,
+  "false_alarm_cost": 5.0,
+  "median_amount_fraud": 9.82,
+  "median_amount_legit": 22.0
+}

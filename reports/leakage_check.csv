@@ -1,0 +1,3 @@
+method,auprc,test_fraud_rows_seen_in_training
+"Version 1: oversample, then random split",0.9892088779866127,1.0
+"Version 2: time split, model trained on past only",0.7547155028659335,0.0

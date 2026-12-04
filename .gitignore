@@ -1,0 +1,9 @@
+# Dataset is downloaded on first run (~100 MB, too large to commit)
+data/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
